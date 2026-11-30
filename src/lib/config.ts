@@ -13,7 +13,7 @@ export const DEFAULT_SITE: SiteInfo = {
   area: "New York, NY",
 };
 
-export type BoothSlug = "takeapic" | "magic-mirror" | "selfie-stand" | "magazine-photo-booth" | "360-photo-booth";
+export type BoothSlug = "takeapic" | "magic-mirror" | "selfie-stand" | "magazine-photo-booth" | "360-photo-booth" | "sidekick";
 
 export type Tier = { id: string; name: string; price: number; hours: number; blurb: string; features: string[]; featured?: boolean };
 
@@ -89,6 +89,18 @@ export const DEFAULT_BOOTHS: Booth[] = [
       { id: "drone", name: "Drone-assisted 360", hours: 4, price: 1195, blurb: "Ground spins plus sweeping aerial angles.", features: ["4 hours", "Everything in Spotlight", "Drone sidekick for aerial 360 shots", "Edited highlight reel after the event"] },
     ],
   },
+  {
+    slug: "sidekick",
+    name: "Sidekick",
+    short: "Our camera drone captures your event from the sky: aerial photos and video.",
+    pricingModel: "Priced by the hour. A licensed pilot flies every booking.",
+    extraHour: 250,
+    tiers: [
+      { id: "aerial", name: "Aerial Photos", hours: 2, price: 595, blurb: "The big-picture shots nobody else can get.", features: ["2 hours of flight coverage", "Licensed, insured drone pilot", "Aerial group & venue photos", "Edited photos delivered online"] },
+      { id: "photo-video", name: "Photo + Video", hours: 3, price: 895, featured: true, blurb: "Stills plus cinematic aerial footage.", features: ["3 hours of flight coverage", "Everything in Aerial Photos", "4K aerial video clips", "Online gallery after the event"] },
+      { id: "highlight", name: "Highlight Film", hours: 4, price: 1295, blurb: "Your event, edited into a film from above.", features: ["4 hours of flight coverage", "Everything in Photo + Video", "Edited highlight reel with music", "Day and night flights"] },
+    ],
+  },
 ];
 
 export type AddOn = { id: string; name: string; price: number; icon: string; blurb: string; quoted?: boolean };
@@ -125,7 +137,7 @@ export const DEFAULT_FAQS: Faq[] = [
   },
   {
     q: "Which booth should I choose?",
-    a: "The Takeapic AI robot comes to your guests and is our signature experience. The Magic Mirror is a talking, printing mirror booth. The Selfie Stand is a compact ring-lit selfie station with prints. The Magazine Photo Booth puts guests on a life-size magazine cover. The 360 Photo Booth films slow-motion spins, with a drone option. Many hosts book two together.",
+    a: "The Takeapic AI robot comes to your guests and is our signature experience. The Magic Mirror is a talking, printing mirror booth. The Selfie Stand is a compact ring-lit selfie station with prints. The Magazine Photo Booth puts guests on a life-size magazine cover. The 360 Photo Booth films slow-motion spins, with a drone option. Sidekick is our camera drone for aerial photos and video. Many hosts book two together.",
   },
   {
     q: "Do guests get their photos right away?",

@@ -130,7 +130,7 @@ summary{cursor:pointer;font-weight:600}
 .photo-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:28px}
 .photo-grid .tile{aspect-ratio:4/5}
 .photo-grid img{object-fit:cover}
-.photo-grid.clips .tile:has(video){aspect-ratio:9/16}.photo-grid.clips .tile:has(img){aspect-ratio:1}
+.photo-grid.clips .tile:has(video){aspect-ratio:9/16}.photo-grid.clips .tile:has(img){aspect-ratio:1}.photo-grid .tile.wide{grid-column:1/-1;aspect-ratio:16/9}.photo-grid.landscape .tile{aspect-ratio:4/3}.photo-grid.landscape .tile.wide{aspect-ratio:16/9}
 .footer-cols{display:flex;gap:48px;flex-wrap:wrap}
 .footer-links strong{color:var(--ink);margin-bottom:4px}
 .total{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:baseline;margin:0;font-size:1.1rem}

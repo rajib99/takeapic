@@ -1,38 +1,123 @@
 {
+  "360/clip-01.jpg": {
+    "url": "https://76o3irploizjhf6z.public.blob.vercel-storage.com/takeapic/360/clip-01-153bb571.jpg",
+    "w": 478,
+    "h": 850
+  },
+  "360/clip-01.mp4": {
+    "url": "https://76o3irploizjhf6z.public.blob.vercel-storage.com/takeapic/360/clip-01-f93a2ba6.mp4",
+    "w": 478,
+    "h": 850
+  },
+  "360/clip-02.jpg": {
+    "url": "https://76o3irploizjhf6z.public.blob.vercel-storage.com/takeapic/360/clip-02-b6784782.jpg",
+    "w": 478,
+    "h": 850
+  },
+  "360/clip-02.mp4": {
+    "url": "https://76o3irploizjhf6z.public.blob.vercel-storage.com/takeapic/360/clip-02-fb9f26d3.mp4",
+    "w": 478,
+    "h": 850
+  },
+  "360/clip-03.jpg": {
+    "url": "https://76o3irploizjhf6z.public.blob.vercel-storage.com/takeapic/360/clip-03-4c99eff3.jpg",
+    "w": 478,
+    "h": 850
+  },
+  "360/clip-03.mp4": {
+    "url": "https://76o3irploizjhf6z.public.blob.vercel-storage.com/takeapic/360/clip-03-54f31ccf.mp4",
+    "w": 478,
+    "h": 850
+  },
+  "360/clip-04.jpg": {
+    "url": "https://76o3irploizjhf6z.public.blob.vercel-storage.com/takeapic/360/clip-04-32031817.jpg",
+    "w": 478,
+    "h": 850
+  },
+  "360/clip-04.mp4": {
+    "url": "https://76o3irploizjhf6z.public.blob.vercel-storage.com/takeapic/360/clip-04-fa89f1c8.mp4",
+    "w": 478,
+    "h": 850
+  },
+  "360/clip-05.jpg": {
+    "url": "https://76o3irploizjhf6z.public.blob.vercel-storage.com/takeapic/360/clip-05-d59b2526.jpg",
+    "w": 478,
+    "h": 850
+  },
+  "360/clip-05.mp4": {
+    "url": "https://76o3irploizjhf6z.public.blob.vercel-storage.com/takeapic/360/clip-05-1eff1f99.mp4",
+    "w": 478,
+    "h": 850
+  },
+  "360/clip-06.jpg": {
+    "url": "https://76o3irploizjhf6z.public.blob.vercel-storage.com/takeapic/360/clip-06-4250970a.jpg",
+    "w": 478,
+    "h": 850
+  },
+  "360/clip-06.mp4": {
+    "url": "https://76o3irploizjhf6z.public.blob.vercel-storage.com/takeapic/360/clip-06-9ae91270.mp4",
+    "w": 478,
+    "h": 850
+  },
+  "360/clip-07.jpg": {
+    "url": "https://76o3irploizjhf6z.public.blob.vercel-storage.com/takeapic/360/clip-07-14935f17.jpg",
+    "w": 478,
+    "h": 850
+  },
+  "360/clip-07.mp4": {
+    "url": "https://76o3irploizjhf6z.public.blob.vercel-storage.com/takeapic/360/clip-07-4d39acae.mp4",
+    "w": 478,
+    "h": 850
+  },
+  "360/clip-08.jpg": {
+    "url": "https://76o3irploizjhf6z.public.blob.vercel-storage.com/takeapic/360/clip-08-721defe7.jpg",
+    "w": 478,
+    "h": 850
+  },
+  "360/clip-08.mp4": {
+    "url": "https://76o3irploizjhf6z.public.blob.vercel-storage.com/takeapic/360/clip-08-e079a48d.mp4",
+    "w": 478,
+    "h": 850
+  },
   "360/hero.jpg": {
-    "url": "https://76o3irploizjhf6z.public.blob.vercel-storage.com/takeapic/360/hero-9fa86463.jpg",
-    "w": 720,
-    "h": 1280
+    "url": "https://76o3irploizjhf6z.public.blob.vercel-storage.com/takeapic/360/hero-a26683ea.jpg",
+    "w": 478,
+    "h": 850
+  },
+  "360/hero.mp4": {
+    "url": "https://76o3irploizjhf6z.public.blob.vercel-storage.com/takeapic/360/hero-05232a4e.mp4",
+    "w": 478,
+    "h": 850
   },
   "360/photo-01.jpg": {
-    "url": "https://76o3irploizjhf6z.public.blob.vercel-storage.com/takeapic/360/photo-01-9b3d6951.jpg",
-    "w": 960,
-    "h": 1200
+    "url": "https://76o3irploizjhf6z.public.blob.vercel-storage.com/takeapic/360/photo-01-fff9c92d.jpg",
+    "w": 1200,
+    "h": 1600
   },
   "360/photo-02.jpg": {
-    "url": "https://76o3irploizjhf6z.public.blob.vercel-storage.com/takeapic/360/photo-02-d178c3d7.jpg",
-    "w": 960,
-    "h": 1200
+    "url": "https://76o3irploizjhf6z.public.blob.vercel-storage.com/takeapic/360/photo-02-64fb6ee8.jpg",
+    "w": 1200,
+    "h": 1600
   },
   "360/photo-03.jpg": {
-    "url": "https://76o3irploizjhf6z.public.blob.vercel-storage.com/takeapic/360/photo-03-ff26b2f4.jpg",
-    "w": 960,
-    "h": 1200
+    "url": "https://76o3irploizjhf6z.public.blob.vercel-storage.com/takeapic/360/photo-03-107273cf.jpg",
+    "w": 563,
+    "h": 750
   },
   "360/photo-04.jpg": {
-    "url": "https://76o3irploizjhf6z.public.blob.vercel-storage.com/takeapic/360/photo-04-d2a5271a.jpg",
-    "w": 960,
-    "h": 1200
+    "url": "https://76o3irploizjhf6z.public.blob.vercel-storage.com/takeapic/360/photo-04-e463083c.jpg",
+    "w": 768,
+    "h": 768
   },
-  "360/photo-05.jpg": {
-    "url": "https://76o3irploizjhf6z.public.blob.vercel-storage.com/takeapic/360/photo-05-900bcf64.jpg",
-    "w": 960,
-    "h": 1200
+  "360/wide.jpg": {
+    "url": "https://76o3irploizjhf6z.public.blob.vercel-storage.com/takeapic/360/wide-f7166ded.jpg",
+    "w": 720,
+    "h": 406
   },
-  "360/photo-06.jpg": {
-    "url": "https://76o3irploizjhf6z.public.blob.vercel-storage.com/takeapic/360/photo-06-18e0059c.jpg",
-    "w": 960,
-    "h": 1200
+  "360/wide.mp4": {
+    "url": "https://76o3irploizjhf6z.public.blob.vercel-storage.com/takeapic/360/wide-87aa5f49.mp4",
+    "w": 720,
+    "h": 406
   },
   "booths/mirror.jpg": {
     "url": "https://76o3irploizjhf6z.public.blob.vercel-storage.com/takeapic/booths/mirror-e1889ea2.jpg",
@@ -618,6 +703,96 @@
     "url": "https://76o3irploizjhf6z.public.blob.vercel-storage.com/takeapic/robot/studio-d1beeecc.jpg",
     "w": 1297,
     "h": 1297
+  },
+  "sidekick/deck.jpg": {
+    "url": "https://76o3irploizjhf6z.public.blob.vercel-storage.com/takeapic/sidekick/deck-a5f7dac6.jpg",
+    "w": 720,
+    "h": 406
+  },
+  "sidekick/deck.mp4": {
+    "url": "https://76o3irploizjhf6z.public.blob.vercel-storage.com/takeapic/sidekick/deck-4adcd078.mp4",
+    "w": 720,
+    "h": 406
+  },
+  "sidekick/hero.jpg": {
+    "url": "https://76o3irploizjhf6z.public.blob.vercel-storage.com/takeapic/sidekick/hero-27bc67c9.jpg",
+    "w": 1200,
+    "h": 1600
+  },
+  "sidekick/photo-01.jpg": {
+    "url": "https://76o3irploizjhf6z.public.blob.vercel-storage.com/takeapic/sidekick/photo-01-855a4504.jpg",
+    "w": 1440,
+    "h": 1080
+  },
+  "sidekick/photo-02.jpg": {
+    "url": "https://76o3irploizjhf6z.public.blob.vercel-storage.com/takeapic/sidekick/photo-02-afd54ca0.jpg",
+    "w": 1440,
+    "h": 1080
+  },
+  "sidekick/photo-03.jpg": {
+    "url": "https://76o3irploizjhf6z.public.blob.vercel-storage.com/takeapic/sidekick/photo-03-edfc56f4.jpg",
+    "w": 1440,
+    "h": 1080
+  },
+  "sidekick/photo-04.jpg": {
+    "url": "https://76o3irploizjhf6z.public.blob.vercel-storage.com/takeapic/sidekick/photo-04-4c931112.jpg",
+    "w": 1440,
+    "h": 1080
+  },
+  "sidekick/photo-05.jpg": {
+    "url": "https://76o3irploizjhf6z.public.blob.vercel-storage.com/takeapic/sidekick/photo-05-5653b6c6.jpg",
+    "w": 1440,
+    "h": 1080
+  },
+  "sidekick/photo-06.jpg": {
+    "url": "https://76o3irploizjhf6z.public.blob.vercel-storage.com/takeapic/sidekick/photo-06-240789ef.jpg",
+    "w": 1440,
+    "h": 1080
+  },
+  "sidekick/photo-07.jpg": {
+    "url": "https://76o3irploizjhf6z.public.blob.vercel-storage.com/takeapic/sidekick/photo-07-d0a75494.jpg",
+    "w": 1440,
+    "h": 1080
+  },
+  "sidekick/photo-08.jpg": {
+    "url": "https://76o3irploizjhf6z.public.blob.vercel-storage.com/takeapic/sidekick/photo-08-2944802c.jpg",
+    "w": 1440,
+    "h": 1080
+  },
+  "sidekick/photo-09.jpg": {
+    "url": "https://76o3irploizjhf6z.public.blob.vercel-storage.com/takeapic/sidekick/photo-09-19e0b38b.jpg",
+    "w": 1440,
+    "h": 1080
+  },
+  "sidekick/photo-10.jpg": {
+    "url": "https://76o3irploizjhf6z.public.blob.vercel-storage.com/takeapic/sidekick/photo-10-8ed5bdee.jpg",
+    "w": 1440,
+    "h": 1080
+  },
+  "sidekick/photo-11.jpg": {
+    "url": "https://76o3irploizjhf6z.public.blob.vercel-storage.com/takeapic/sidekick/photo-11-dbc2e138.jpg",
+    "w": 1440,
+    "h": 1080
+  },
+  "sidekick/photo-12.jpg": {
+    "url": "https://76o3irploizjhf6z.public.blob.vercel-storage.com/takeapic/sidekick/photo-12-50b7d362.jpg",
+    "w": 1440,
+    "h": 1080
+  },
+  "sidekick/photo-13.jpg": {
+    "url": "https://76o3irploizjhf6z.public.blob.vercel-storage.com/takeapic/sidekick/photo-13-a5132009.jpg",
+    "w": 1440,
+    "h": 1080
+  },
+  "sidekick/photo-14.jpg": {
+    "url": "https://76o3irploizjhf6z.public.blob.vercel-storage.com/takeapic/sidekick/photo-14-2e1e21d3.jpg",
+    "w": 1440,
+    "h": 1080
+  },
+  "sidekick/photo-15.jpg": {
+    "url": "https://76o3irploizjhf6z.public.blob.vercel-storage.com/takeapic/sidekick/photo-15-1cf9fe16.jpg",
+    "w": 1496,
+    "h": 1496
   },
   "vogue/cover-01.jpg": {
     "url": "https://76o3irploizjhf6z.public.blob.vercel-storage.com/takeapic/vogue/cover-01-8e4c4436.jpg",

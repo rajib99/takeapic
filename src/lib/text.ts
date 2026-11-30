@@ -16,6 +16,7 @@ export const GROUPS: Record<string, string> = {
   selfie: "Selfie Stand page",
   magazine: "Magazine Photo Booth page",
   t360: "360 Photo Booth page",
+  sidekick: "Sidekick page",
   packages: "Packages page",
   gallery: "Gallery page",
   how: "How it works page",
@@ -35,6 +36,7 @@ add("site.nav.mirror", "Menu: Magic Mirror", "Magic Mirror");
 add("site.nav.selfie", "Menu: Selfie Stand", "Selfie Stand");
 add("site.nav.magazine", "Menu: Magazine", "Magazine Photo Booth");
 add("site.nav.t360", "Menu: 360", "360 Photo Booth");
+add("site.nav.sidekick", "Menu: Sidekick", "Sidekick");
 add("site.nav.book", "Menu: Book button", "Book now");
 add("site.footer.booths", "Footer: Booths column title", "Booths");
 add("site.footer.info", "Footer: Info column title", "Info");
@@ -63,7 +65,7 @@ add("home.features.2.text", "Feature 2 text", "A drone sidekick supports our 360
 add("home.features.3.title", "Feature 3 title", "📖 Magazine booth");
 add("home.features.3.text", "Feature 3 text", "Step onto the red carpet and get a cover-style shot, with a backside view in our magazine booth.", true);
 add("home.booths.title", "Booths heading", "Choose your experience");
-add("home.booths.lead", "Booths paragraph", "Five booths, each with its own packages and add-ons. Book one, or mix them for the full show.", true);
+add("home.booths.lead", "Booths paragraph", "Six experiences, each with its own packages and add-ons. Book one, or mix them for the full show.", true);
 add("home.reviews.eyebrow", "Testimonials small label", "Testimonials");
 add("home.reviews.title", "Testimonials heading", "Loved by hosts");
 add("home.moments.title", "Event photos heading", "Moments from real events");
@@ -200,9 +202,31 @@ add("t360.f6.title", "Feature 6 title", "Room for the squad");
 add("t360.f6.text", "Feature 6 text", "The platform fits up to four guests at once for group spins.", true);
 add("t360.highlights", "Photos heading", "360 highlights");
 
+// ── Sidekick page ───────────────────────────────────────────────────────────
+add("sidekick.seo.title", "Google title", "Sidekick Drone Event Photography");
+add("sidekick.seo.description", "Google description", "Book Sidekick, our camera drone, for aerial event photos and video in New York: venue flyovers, giant group shots and cinematic highlight films, flown by a licensed pilot.", true);
+add("sidekick.eyebrow", "Small label", "Sidekick Drone");
+add("sidekick.title", "Headline", "Your event, seen from *the sky*.");
+add("sidekick.lead", "Paragraph", "Sidekick is our camera drone. It rises above the party to capture the venue, the crowd and the moments in between, from angles no booth or photographer on the ground can reach.", true);
+add("sidekick.features", "Features heading", "What Sidekick brings");
+add("sidekick.f1.title", "Feature 1 title", "Aerial photos");
+add("sidekick.f1.text", "Feature 1 text", "Sweeping shots of your venue, the setting and everyone in it, in sharp high resolution.", true);
+add("sidekick.f2.title", "Feature 2 title", "Cinematic video");
+add("sidekick.f2.text", "Feature 2 text", "Smooth 4K flyovers, reveals and tracking shots that make any event look like a movie.", true);
+add("sidekick.f3.title", "Feature 3 title", "Giant group shots");
+add("sidekick.f3.text", "Feature 3 text", "Fit every guest in one frame. Sidekick goes up high so nobody gets left out.", true);
+add("sidekick.f4.title", "Feature 4 title", "Day or night");
+add("sidekick.f4.text", "Feature 4 text", "Golden-hour landscapes, poolside lounging or a lit-up party after dark.", true);
+add("sidekick.f5.title", "Feature 5 title", "Licensed pilot");
+add("sidekick.f5.text", "Feature 5 text", "A licensed, insured pilot flies every booking and checks the airspace before takeoff.", true);
+add("sidekick.f6.title", "Feature 6 title", "Pairs with the 360");
+add("sidekick.f6.text", "Feature 6 text", "Add Sidekick to the 360 Photo Booth for aerial angles in your slow-mo spins.", true);
+add("sidekick.gallery", "Photos heading", "From above");
+add("sidekick.galleryLead", "Photos paragraph", "Real flights: countryside, poolside, parties and waterfronts.");
+
 // ── Packages, gallery, how, faq, contact ────────────────────────────────────
 add("packages.seo.title", "Google title", "Photo Booth Packages & Pricing");
-add("packages.seo.description", "Google description", "Pricing for every Take a pic booth: Takeapic AI robot, Magic Mirror, Selfie Stand, Magazine Photo Booth and 360 Photo Booth, plus add-ons.", true);
+add("packages.seo.description", "Google description", "Pricing for every Take a pic booth: Takeapic AI robot, Magic Mirror, Selfie Stand, Magazine Photo Booth, 360 Photo Booth and Sidekick drone, plus add-ons.", true);
 add("packages.title", "Page heading", "Packages & pricing");
 add("packages.lead", "Paragraph", "Every package includes delivery, setup, takedown and instant photo sharing.");
 
@@ -217,7 +241,7 @@ add("how.seo.title", "Google title", "How It Works");
 add("how.seo.description", "Google description", "Book a photo booth in four steps: choose a booth and package, pay a deposit, we set up, your guests get their photos instantly.", true);
 add("how.title", "Page heading", "How it works");
 add("how.s1.title", "Step 1 title", "Choose your booth");
-add("how.s1.text", "Step 1 text", "Pick the Takeapic robot, Magic Mirror, Selfie Stand, Magazine or 360 booth, a package and any add-ons.", true);
+add("how.s1.text", "Step 1 text", "Pick the Takeapic robot, Magic Mirror, Selfie Stand, Magazine or 360 booth, or the Sidekick drone, a package and any add-ons.", true);
 add("how.s2.title", "Step 2 title", "Pay a deposit");
 add("how.s2.text", "Step 2 text", "Secure checkout through Stripe holds your date instantly.", true);
 add("how.s3.title", "Step 3 title", "We set up");

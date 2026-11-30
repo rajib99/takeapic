@@ -29,7 +29,10 @@ const dims = (f) => {
 };
 
 const MANIFEST = join(ROOT, "src/lib/media-manifest.json");
-const manifest = only ? JSON.parse(readFileSync(MANIFEST, "utf8")) : {};
+// --only replaces that folder's entries (files deleted locally drop out) and keeps everything else.
+const manifest = only
+  ? Object.fromEntries(Object.entries(JSON.parse(readFileSync(MANIFEST, "utf8"))).filter(([k]) => !k.startsWith(`${only}/`)))
+  : {};
 for (const file of walk(only ? join(DIR, only) : DIR).filter((f) => !f.endsWith(".DS_Store")).sort()) {
   const key = relative(DIR, file);
   let url = `/media/${key}`;

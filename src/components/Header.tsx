@@ -10,6 +10,7 @@ export async function Header() {
     ["/selfie-stand", t("site.nav.selfie")],
     ["/magazine-photo-booth", t("site.nav.magazine")],
     ["/360-photo-booth", t("site.nav.t360")],
+    ["/sidekick", t("site.nav.sidekick")],
   ];
   return (
     <header className="header">

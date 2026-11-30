@@ -9,6 +9,7 @@ const COVER: Record<BoothSlug, string> = {
   "selfie-stand": "booths/mirror.jpg",
   "magazine-photo-booth": "vogue/cover-06.jpg",
   "360-photo-booth": "360/photo-01.jpg",
+  sidekick: "sidekick/hero.jpg",
 };
 
 export async function BoothCards() {

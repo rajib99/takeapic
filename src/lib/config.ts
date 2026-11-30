@@ -13,7 +13,7 @@ export const DEFAULT_SITE: SiteInfo = {
   area: "New York, NY",
 };
 
-export type BoothSlug = "takeapic" | "magic-mirror" | "magazine-photo-booth" | "360-photo-booth";
+export type BoothSlug = "takeapic" | "magic-mirror" | "selfie-stand" | "magazine-photo-booth" | "360-photo-booth";
 
 export type Tier = { id: string; name: string; price: number; hours: number; blurb: string; features: string[]; featured?: boolean };
 
@@ -51,6 +51,18 @@ export const DEFAULT_BOOTHS: Booth[] = [
       { id: "digital", name: "Digital", hours: 3, price: 595, blurb: "All the fun, delivered straight to phones.", features: ["3 hours of mirror time", "Touch animations & voice prompts", "Unlimited digital photos", "Instant text, email & QR sharing", "Standard prop kit"] },
       { id: "prints", name: "Unlimited Prints", hours: 3, price: 795, featured: true, blurb: "Guests leave with a keepsake in hand.", features: ["Everything in Digital", "Unlimited 2x6 or 4x6 prints", "Standard backdrop", "Online gallery after the event"] },
       { id: "guestbook", name: "Guest Book", hours: 4, price: 995, blurb: "Prints for guests, plus a scrapbook for you.", features: ["Everything in Unlimited Prints", "4 hours of mirror time", "Scrapbook guest book with duplicate prints", "Dedicated on-site attendant"] },
+    ],
+  },
+  {
+    slug: "selfie-stand",
+    name: "Selfie Stand",
+    short: "A sleek, ring-lit selfie station with instant prints and sharing.",
+    pricingModel: "Priced by print package. Every package runs 3 to 4 hours.",
+    extraHour: 150,
+    tiers: [
+      { id: "digital", name: "Digital", hours: 3, price: 445, blurb: "Quick, fun shots straight to phones.", features: ["3 hours of selfie time", "Touchscreen with on-screen countdown", "Unlimited digital photos & GIFs", "Instant text, email & QR sharing", "Standard prop kit"] },
+      { id: "prints", name: "Unlimited Prints", hours: 3, price: 595, featured: true, blurb: "A printed keepsake for every guest.", features: ["Everything in Digital", "Unlimited 2x6 or 4x6 prints", "Custom print layout with your names & date", "Online gallery after the event"] },
+      { id: "party", name: "All-Night Party", hours: 4, price: 795, blurb: "The full party, start to finish.", features: ["Everything in Unlimited Prints", "4 hours of selfie time", "Standard backdrop", "Dedicated on-site attendant"] },
     ],
   },
   {
@@ -113,7 +125,7 @@ export const DEFAULT_FAQS: Faq[] = [
   },
   {
     q: "Which booth should I choose?",
-    a: "The Takeapic AI robot comes to your guests and is our signature experience. The Magic Mirror is a talking, printing mirror booth. The Magazine Photo Booth puts guests on a life-size magazine cover. The 360 Photo Booth films slow-motion spins, with a drone option. Many hosts book two together.",
+    a: "The Takeapic AI robot comes to your guests and is our signature experience. The Magic Mirror is a talking, printing mirror booth. The Selfie Stand is a compact ring-lit selfie station with prints. The Magazine Photo Booth puts guests on a life-size magazine cover. The 360 Photo Booth films slow-motion spins, with a drone option. Many hosts book two together.",
   },
   {
     q: "Do guests get their photos right away?",

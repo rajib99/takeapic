@@ -2,6 +2,7 @@
 // ({ key: { url, w, h } }) which the site reads. Commit the manifest afterwards.
 //   BLOB_READ_WRITE_TOKEN=... npm run media:upload
 //   npm run media:local   -> manifest points at /media/* for local preview only
+//   npm run media:upload -- --only mirror   -> upload one folder, keep the rest of the manifest
 import { put } from "@vercel/blob";
 import { execFileSync } from "node:child_process";
 import { createHash } from "node:crypto";
@@ -11,6 +12,8 @@ import { join, relative } from "node:path";
 const ROOT = new URL("..", import.meta.url).pathname;
 const DIR = join(ROOT, "public/media");
 const local = process.argv.includes("--local");
+const onlyAt = process.argv.indexOf("--only");
+const only = onlyAt > -1 ? process.argv[onlyAt + 1] : null;
 // Auth: BLOB_READ_WRITE_TOKEN, or OIDC (VERCEL_OIDC_TOKEN + BLOB_STORE_ID, both from `vercel env pull`).
 const { BLOB_READ_WRITE_TOKEN, VERCEL_OIDC_TOKEN, BLOB_STORE_ID } = process.env;
 if (!local && !BLOB_READ_WRITE_TOKEN && !(VERCEL_OIDC_TOKEN && BLOB_STORE_ID)) {
@@ -25,8 +28,9 @@ const dims = (f) => {
   return { w, h };
 };
 
-const manifest = {};
-for (const file of walk(DIR).filter((f) => !f.endsWith(".DS_Store")).sort()) {
+const MANIFEST = join(ROOT, "src/lib/media-manifest.json");
+const manifest = only ? JSON.parse(readFileSync(MANIFEST, "utf8")) : {};
+for (const file of walk(only ? join(DIR, only) : DIR).filter((f) => !f.endsWith(".DS_Store")).sort()) {
   const key = relative(DIR, file);
   let url = `/media/${key}`;
   if (!local) {
@@ -43,5 +47,6 @@ for (const file of walk(DIR).filter((f) => !f.endsWith(".DS_Store")).sort()) {
   manifest[key] = { url, ...dims(file) };
   console.log(key, "->", url);
 }
-writeFileSync(join(ROOT, "src/lib/media-manifest.json"), JSON.stringify(manifest, null, 2) + "\n");
+const sorted = Object.fromEntries(Object.entries(manifest).sort(([a], [b]) => (a < b ? -1 : 1)));
+writeFileSync(MANIFEST, JSON.stringify(sorted, null, 2) + "\n");
 console.log(`\n${Object.keys(manifest).length} files. Wrote src/lib/media-manifest.json`);

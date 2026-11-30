@@ -13,6 +13,7 @@ export const GROUPS: Record<string, string> = {
   pricing: "Pricing blocks (every booth page)",
   takeapic: "Takeapic page",
   mirror: "Magic Mirror page",
+  selfie: "Selfie Stand page",
   magazine: "Magazine Photo Booth page",
   t360: "360 Photo Booth page",
   packages: "Packages page",
@@ -31,6 +32,7 @@ const add = (key: string, label: string, value: string, area = false) => {
 // ── Header, footer, search listing ──────────────────────────────────────────
 add("site.nav.takeapic", "Menu: Takeapic", "Takeapic");
 add("site.nav.mirror", "Menu: Magic Mirror", "Magic Mirror");
+add("site.nav.selfie", "Menu: Selfie Stand", "Selfie Stand");
 add("site.nav.magazine", "Menu: Magazine", "Magazine Photo Booth");
 add("site.nav.t360", "Menu: 360", "360 Photo Booth");
 add("site.nav.book", "Menu: Book button", "Book now");
@@ -61,7 +63,7 @@ add("home.features.2.text", "Feature 2 text", "A drone sidekick supports our 360
 add("home.features.3.title", "Feature 3 title", "📖 Magazine booth");
 add("home.features.3.text", "Feature 3 text", "Step onto the red carpet and get a cover-style shot, with a backside view in our magazine booth.", true);
 add("home.booths.title", "Booths heading", "Choose your experience");
-add("home.booths.lead", "Booths paragraph", "Four booths, each with its own packages and add-ons. Book one, or mix them for the full show.", true);
+add("home.booths.lead", "Booths paragraph", "Five booths, each with its own packages and add-ons. Book one, or mix them for the full show.", true);
 add("home.reviews.eyebrow", "Testimonials small label", "Testimonials");
 add("home.reviews.title", "Testimonials heading", "Loved by hosts");
 add("home.moments.title", "Event photos heading", "Moments from real events");
@@ -148,8 +150,30 @@ add("mirror.f5.title", "Feature 5 title", "Props & backdrops");
 add("mirror.f5.text", "Feature 5 text", "A standard prop kit comes with every package. Upgrade the props or backdrop to match your theme.", true);
 add("mirror.f6.title", "Feature 6 title", "Instant sharing");
 add("mirror.f6.text", "Feature 6 text", "Photos go straight to phones by text, email or QR code, ready to post.", true);
-add("mirror.moments", "Photos heading", "Mirror moments");
-add("mirror.momentsLead", "Photos paragraph", "Real guests at real events.");
+add("mirror.moments", "Clips heading", "Mirror moments");
+add("mirror.momentsLead", "Clips paragraph", "Weddings, quinceañeras and parties: see the mirror in action.");
+
+// ── Selfie Stand page ───────────────────────────────────────────────────────
+add("selfie.seo.title", "Google title", "Selfie Stand Photo Booth Rental");
+add("selfie.seo.description", "Google description", "Rent a Selfie Stand photo booth in New York: a sleek ring-lit selfie station with touchscreen, instant prints and sharing. Packages by print option.", true);
+add("selfie.eyebrow", "Small label", "Selfie Stand");
+add("selfie.title", "Headline", "Strike a pose, get the *print*.");
+add("selfie.lead", "Paragraph", "A sleek, ring-lit selfie station that fits anywhere. Guests tap the screen, count down, pose and walk away with a print in seconds.", true);
+add("selfie.features", "Features heading", "How the Selfie Stand works");
+add("selfie.f1.title", "Feature 1 title", "Tap and pose");
+add("selfie.f1.text", "Feature 1 text", "A simple touchscreen with a live preview and countdown. No attendant needed to get the shot.", true);
+add("selfie.f2.title", "Feature 2 title", "Flattering ring light");
+add("selfie.f2.text", "Feature 2 text", "Built-in studio lighting keeps every photo bright and sharp, even on a dark dance floor.", true);
+add("selfie.f3.title", "Feature 3 title", "Filters & GIFs");
+add("selfie.f3.text", "Feature 3 text", "Stills, GIFs and boomerangs with fun filters and your custom overlay.", true);
+add("selfie.f4.title", "Feature 4 title", "Prints in seconds");
+add("selfie.f4.text", "Feature 4 text", "Lab-quality 2x6 strips or 4x6 prints, ready before guests leave the stand.", true);
+add("selfie.f5.title", "Feature 5 title", "Small footprint");
+add("selfie.f5.text", "Feature 5 text", "Fits in a corner, a hallway or a crowded venue. A standard prop kit comes with every package.", true);
+add("selfie.f6.title", "Feature 6 title", "Instant sharing");
+add("selfie.f6.text", "Feature 6 text", "Photos go straight to phones by text, email or QR code, ready to post.", true);
+add("selfie.moments", "Photos heading", "Selfie moments");
+add("selfie.momentsLead", "Photos paragraph", "Real guests at real events.");
 
 // ── Magazine page ───────────────────────────────────────────────────────────
 add("magazine.seo.title", "Google title", "Magazine Photo Booth Rental");
@@ -178,7 +202,7 @@ add("t360.highlights", "Photos heading", "360 highlights");
 
 // ── Packages, gallery, how, faq, contact ────────────────────────────────────
 add("packages.seo.title", "Google title", "Photo Booth Packages & Pricing");
-add("packages.seo.description", "Google description", "Pricing for every Take a pic booth: Takeapic AI robot, Magic Mirror, Magazine Photo Booth and 360 Photo Booth, plus add-ons.", true);
+add("packages.seo.description", "Google description", "Pricing for every Take a pic booth: Takeapic AI robot, Magic Mirror, Selfie Stand, Magazine Photo Booth and 360 Photo Booth, plus add-ons.", true);
 add("packages.title", "Page heading", "Packages & pricing");
 add("packages.lead", "Paragraph", "Every package includes delivery, setup, takedown and instant photo sharing.");
 
@@ -193,7 +217,7 @@ add("how.seo.title", "Google title", "How It Works");
 add("how.seo.description", "Google description", "Book a photo booth in four steps: choose a booth and package, pay a deposit, we set up, your guests get their photos instantly.", true);
 add("how.title", "Page heading", "How it works");
 add("how.s1.title", "Step 1 title", "Choose your booth");
-add("how.s1.text", "Step 1 text", "Pick the Takeapic robot, Magic Mirror, Magazine or 360 booth, a package and any add-ons.", true);
+add("how.s1.text", "Step 1 text", "Pick the Takeapic robot, Magic Mirror, Selfie Stand, Magazine or 360 booth, a package and any add-ons.", true);
 add("how.s2.title", "Step 2 title", "Pay a deposit");
 add("how.s2.text", "Step 2 text", "Secure checkout through Stripe holds your date instantly.", true);
 add("how.s3.title", "Step 3 title", "We set up");

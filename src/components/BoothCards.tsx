@@ -5,7 +5,8 @@ import { getSite } from "@/lib/content";
 
 const COVER: Record<BoothSlug, string> = {
   takeapic: "robot/studio.jpg",
-  "magic-mirror": "booths/mirror.jpg",
+  "magic-mirror": "mirror/photo-01.jpg",
+  "selfie-stand": "booths/mirror.jpg",
   "magazine-photo-booth": "vogue/cover-06.jpg",
   "360-photo-booth": "360/photo-01.jpg",
 };

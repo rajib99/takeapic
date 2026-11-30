@@ -519,6 +519,56 @@
     "w": 320,
     "h": 320
   },
+  "mirror/hero.jpg": {
+    "url": "https://76o3irploizjhf6z.public.blob.vercel-storage.com/takeapic/mirror/hero-5ef849cb.jpg",
+    "w": 478,
+    "h": 850
+  },
+  "mirror/hero.mp4": {
+    "url": "https://76o3irploizjhf6z.public.blob.vercel-storage.com/takeapic/mirror/hero-a11da204.mp4",
+    "w": 478,
+    "h": 850
+  },
+  "mirror/party.jpg": {
+    "url": "https://76o3irploizjhf6z.public.blob.vercel-storage.com/takeapic/mirror/party-e1889ea2.jpg",
+    "w": 478,
+    "h": 850
+  },
+  "mirror/party.mp4": {
+    "url": "https://76o3irploizjhf6z.public.blob.vercel-storage.com/takeapic/mirror/party-0c0304c6.mp4",
+    "w": 478,
+    "h": 850
+  },
+  "mirror/photo-01.jpg": {
+    "url": "https://76o3irploizjhf6z.public.blob.vercel-storage.com/takeapic/mirror/photo-01-1c996547.jpg",
+    "w": 1080,
+    "h": 1080
+  },
+  "mirror/photo-02.jpg": {
+    "url": "https://76o3irploizjhf6z.public.blob.vercel-storage.com/takeapic/mirror/photo-02-c8074537.jpg",
+    "w": 1080,
+    "h": 1080
+  },
+  "mirror/prints.jpg": {
+    "url": "https://76o3irploizjhf6z.public.blob.vercel-storage.com/takeapic/mirror/prints-2c90b432.jpg",
+    "w": 478,
+    "h": 850
+  },
+  "mirror/prints.mp4": {
+    "url": "https://76o3irploizjhf6z.public.blob.vercel-storage.com/takeapic/mirror/prints-4b9979e3.mp4",
+    "w": 478,
+    "h": 850
+  },
+  "mirror/wedding.jpg": {
+    "url": "https://76o3irploizjhf6z.public.blob.vercel-storage.com/takeapic/mirror/wedding-08e33541.jpg",
+    "w": 368,
+    "h": 464
+  },
+  "mirror/wedding.mp4": {
+    "url": "https://76o3irploizjhf6z.public.blob.vercel-storage.com/takeapic/mirror/wedding-14166f46.mp4",
+    "w": 368,
+    "h": 464
+  },
   "robot/branded.jpg": {
     "url": "https://76o3irploizjhf6z.public.blob.vercel-storage.com/takeapic/robot/branded-618ffcfa.jpg",
     "w": 472,

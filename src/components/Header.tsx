@@ -7,6 +7,7 @@ export async function Header() {
   const links = [
     ["/takeapic", t("site.nav.takeapic")],
     ["/magic-mirror", t("site.nav.mirror")],
+    ["/selfie-stand", t("site.nav.selfie")],
     ["/magazine-photo-booth", t("site.nav.magazine")],
     ["/360-photo-booth", t("site.nav.t360")],
   ];

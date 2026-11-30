@@ -56,7 +56,8 @@ export async function updateStored(change: (s: Stored) => void): Promise<void> {
 export const mergeData = (stored: Partial<CatalogData> = {}): CatalogData => ({
   site: { ...DEFAULT_DATA.site, ...stored.site },
   depositPct: stored.depositPct ?? DEFAULT_DATA.depositPct,
-  booths: stored.booths ?? DEFAULT_DATA.booths,
+  // Saved booths keep their edits; a booth added in code since the last save falls back to its default.
+  booths: DEFAULT_DATA.booths.map((b) => stored.booths?.find((s) => s.slug === b.slug) ?? b),
   addons: stored.addons ?? DEFAULT_DATA.addons,
   faqs: stored.faqs ?? DEFAULT_DATA.faqs,
   testimonials: stored.testimonials ?? DEFAULT_DATA.testimonials,

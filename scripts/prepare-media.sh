@@ -5,7 +5,7 @@
 set -euo pipefail
 SRC="${1:?usage: prepare-media.sh <client media folder>}"
 OUT="$(cd "$(dirname "$0")/.." && pwd)/public/media"
-rm -rf "$OUT" && mkdir -p "$OUT"/{hero,robot,vogue,booths,gallery}
+rm -rf "$OUT" && mkdir -p "$OUT"/{hero,robot,vogue,booths,mirror,gallery}
 
 img() { # src dest [max]
   ffmpeg -v error -y -i "$1" -vf "scale='min(${3:-1600},iw)':'min(${3:-1600},ih)':force_original_aspect_ratio=decrease" -q:v 3 "$OUT/$2"
@@ -43,6 +43,15 @@ for f in "6.14.42 PM" "6.35.29 PM" "9.03.34 PM (1)" "9.03.34 PM (2)" "9.03.34 PM
 done
 
 vid "$SRC/mirror.mp4" booths/mirror
+
+# Magic Mirror page (booths/mirror above now belongs to the Selfie Stand page).
+M="$SRC/magic mirror"
+vid "$M/WhatsApp Video 2026-11-27 at 8.17.16 PM (1).mp4" mirror/hero - 3
+vid "$M/WhatsApp Video 2026-11-27 at 8.17.15 PM.mp4" mirror/wedding - 3
+vid "$M/WhatsApp Video 2026-11-27 at 8.17.16 PM (2).mp4" mirror/prints - 1
+vid "$M/WhatsApp Video 2026-11-27 at 8.17.16 PM.mp4" mirror/party
+img "$M/WhatsApp Image 2026-11-27 at 8.20.17 PM (1).jpeg" mirror/photo-01.jpg
+img "$M/WhatsApp Image 2026-11-27 at 8.20.17 PM.jpeg" mirror/photo-02.jpg
 
 # Event gallery: both folders, exact duplicates removed.
 i=0; seen=" "

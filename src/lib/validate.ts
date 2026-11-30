@@ -63,7 +63,7 @@ export function sanitizeBooths(v: unknown): Result<Booth[]> {
     if (!name) return fail("Every booth needs a name.");
     out.push({ slug: base.slug, name, short: str(o.short, 240), pricingModel: str(o.pricingModel, 240), extraHour, tiers });
   }
-  if (out.length !== DEFAULT_BOOTHS.length) return fail("All four booths must be present.");
+  if (out.length !== DEFAULT_BOOTHS.length) return fail("Every booth must be present.");
   return { ok: true, value: DEFAULT_BOOTHS.map((b) => out.find((x) => x.slug === b.slug)!) };
 }
 

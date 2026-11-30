@@ -152,7 +152,7 @@ export async function resetMedia(key: string): Promise<Result> {
 export async function removeMedia(key: string): Promise<Result> {
   if (!(await getAdmin())) return NOT_SIGNED_IN;
   const folder = key.split("/")[0];
-  if (!ADDABLE[folder]) return { ok: false, error: "Only gallery, 360 and magazine photos can be removed." };
+  if (!ADDABLE[folder]) return { ok: false, error: "Only gallery, 360, magazine and Magic Mirror photos can be removed." };
   try {
     await updateStored((s) => {
       s.media ??= {};

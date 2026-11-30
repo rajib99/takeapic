@@ -11,16 +11,21 @@ export async function generateMetadata(): Promise<Metadata> {
 }
 
 const ICONS = ["🪞", "🗣️", "✍️", "🖨️", "🎩", "📲"];
-const PHOTOS = ["11", "12", "16", "17", "18", "19", "20", "29", "33", "54", "57", "62"].map((n) => `gallery/event-${n}.jpg`);
+const CLIPS = [
+  ["mirror/wedding", "The Magic Mirror at a wedding reception"],
+  ["mirror/party", "Guests posing at the Magic Mirror during a quinceañera"],
+  ["mirror/prints", "Magic Mirror prints coming out of the printer"],
+] as const;
 
 export default async function MagicMirrorPage() {
-  const { t, r, video, media, visible } = await getSite();
-  const mirror = video("booths/mirror");
+  const { t, r, video, media, keysIn } = await getSite();
+  const hero = video("mirror/hero");
+  const photos = keysIn("mirror").filter((k) => k.startsWith("mirror/photo-")).map(media);
   const features = ICONS.map((icon, i) => [icon, t(`mirror.f${i + 1}.title`), t(`mirror.f${i + 1}.text`)] as const);
   return (
     <>
       <BoothHero slug="magic-mirror" eyebrow={t("mirror.eyebrow")} title={r("mirror.title")} lead={t("mirror.lead")}>
-        <div className="hero-video"><LazyVideo src={mirror.src.url} poster={mirror.poster.url} label="The Magic Mirror booth in action" /></div>
+        <div className="hero-video"><LazyVideo src={hero.src.url} poster={hero.poster.url} label="The Magic Mirror booth in action" /></div>
       </BoothHero>
 
       <section>
@@ -34,10 +39,18 @@ export default async function MagicMirrorPage() {
         <div className="wrap">
           <h2 className="center">{t("mirror.moments")}</h2>
           <p className="center muted">{t("mirror.momentsLead")}</p>
-          <div className="masonry">
-            {PHOTOS.filter(visible).map(media).map((m, i) => (
-              <figure key={m.url} className="masonry-item">
-                <Image src={m.url} alt={`Guests posing at the Magic Mirror booth, photo ${i + 1}`} width={m.w} height={m.h} sizes="(max-width:760px) 50vw, 33vw" />
+          <div className="photo-grid clips">
+            {CLIPS.map(([base, label]) => {
+              const v = video(base);
+              return (
+                <figure key={base} className="tile">
+                  <LazyVideo src={v.src.url} poster={v.poster.url} label={label} />
+                </figure>
+              );
+            })}
+            {photos.map((m, i) => (
+              <figure key={m.url} className="tile">
+                <Image src={m.url} alt={`Magic Mirror photo booth at an event, photo ${i + 1}`} fill sizes="(max-width:760px) 50vw, 33vw" />
               </figure>
             ))}
           </div>

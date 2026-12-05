@@ -1,6 +1,8 @@
 import Link from "next/link";
 import { GROUPS } from "@/lib/text";
 import { MEDIA_FOLDERS } from "@/lib/media-folders";
+import { adminEmails } from "@/lib/admin-auth";
+import { SignInLink } from "@/components/admin/SignInLink";
 
 export default function Dashboard() {
   const blob = !!(process.env.BLOB_READ_WRITE_TOKEN || (process.env.VERCEL_OIDC_TOKEN && process.env.BLOB_STORE_ID));
@@ -31,6 +33,9 @@ export default function Dashboard() {
             <li><Link href="/admin/data/site">Contact details & deposit</Link></li>
           </ul>
         </section>
+      </div>
+      <div className="a-tiles">
+        <SignInLink emails={adminEmails()} />
       </div>
     </>
   );

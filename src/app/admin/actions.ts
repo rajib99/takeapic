@@ -1,7 +1,8 @@
 "use server";
 import { cookies, headers } from "next/headers";
 import { redirect } from "next/navigation";
-import { adminConfigured, COOKIE, getAdmin, isAdminEmail, passwordMatches, sessionCookie } from "@/lib/admin-auth";
+import { adminConfigured, COOKIE, getAdmin, isAdminEmail, passwordMatches, sessionCookie, signInLinkToken } from "@/lib/admin-auth";
+import { SITE_URL } from "@/lib/config";
 import { type CatalogData } from "@/lib/config";
 import { updateStored } from "@/lib/content";
 import { MANIFEST } from "@/lib/media";
@@ -44,6 +45,13 @@ export async function signIn(_prev: LoginState, form: FormData): Promise<LoginSt
 export async function logout() {
   (await cookies()).delete(COOKIE);
   redirect("/admin/login");
+}
+
+/** Makes a personal sign-in link for one of the ADMIN_EMAILS. Anyone holding it can open the admin. */
+export async function makeSignInLink(email: string): Promise<{ ok: true; url: string } | { ok: false; error: string }> {
+  if (!(await getAdmin())) return { ok: false, error: NOT_SIGNED_IN.ok ? "" : NOT_SIGNED_IN.error };
+  if (!isAdminEmail(email)) return { ok: false, error: "That email isn't in ADMIN_EMAILS." };
+  return { ok: true, url: `${SITE_URL}/admin/go/${signInLinkToken(email)}` };
 }
 
 // ── Text ───────────────────────────────────────────────────────────────────
